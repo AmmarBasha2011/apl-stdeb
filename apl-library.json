@@ -1,0 +1,20 @@
+{
+  "name": "stdeb",
+  "package": "stdeb",
+  "version": "1.0.0",
+  "title": "مكتبة stdeb للغة APL",
+  "description": "مكتبة stdeb للغة APL. كلمات عربية للغة APL تلف حزمة stdeb.",
+  "entry": "stdeb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stdeb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stdeb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stdeb"
+}
